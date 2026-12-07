@@ -31,7 +31,7 @@ source:
 build:
   # this doesn't actually affect the build hashes
   # so duplicate where the build hash should actually change
-  number: 68
+  number: 69
   skip: win
   variant:
     use_keys:
