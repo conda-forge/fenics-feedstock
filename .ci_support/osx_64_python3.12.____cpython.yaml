@@ -30,7 +30,7 @@ libcblas:
 libcholmod:
 - '5'
 libptscotch:
-- 7.0.11
+- 7.0.18
 libumfpack:
 - '6'
 macos_machine:
