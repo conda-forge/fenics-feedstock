@@ -64,7 +64,8 @@ outputs:
         - libboost-devel
         - eigen >=3,<4
         - parmetis
-        - libptscotch
+        - if: target_platform != "osx-arm64"
+          then: libptscotch
         # suitesparse
         - libamd
         - libcholmod
