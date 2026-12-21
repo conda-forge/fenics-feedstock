@@ -1,0 +1,25 @@
+From 03fcbf036dd98f12157827c48646661d6e40201e Mon Sep 17 00:00:00 2001
+From: Sebastian Blauth <sebastian.blauth@itwm.fraunhofer.de>
+Date: Mon, 21 Dec 2026 08:30:33 +0100
+Subject: [PATCH] Use C++17 for compile_cpp_code
+
+---
+ python/dolfin/jit/pybind11jit.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/python/dolfin/jit/pybind11jit.py b/python/dolfin/jit/pybind11jit.py
+index d7a6e3fd5..88d188e64 100644
+--- a/python/dolfin/jit/pybind11jit.py
++++ b/python/dolfin/jit/pybind11jit.py
+@@ -59,7 +59,7 @@ def compile_cpp_code(cpp_code, **kwargs):
+     params['build']['libs'] = dolfin_pc["libraries"] + extra_libraries
+     params['build']['lib_dirs'] = dolfin_pc["library_dirs"] + extra_library_dirs + [sysconfig.get_config_var("LIBDIR")]
+ 
+-    params['build']['cxxflags'] += ('-fno-lto',)
++    params['build']['cxxflags'] += ('-fno-lto', '-std=c++17')
+     if sys.platform == 'darwin':
+         # -undefined dynamic_lookup is needed because Python itself will resolve
+         # symbols in libpython at runtime.
+-- 
+2.52.1
+
