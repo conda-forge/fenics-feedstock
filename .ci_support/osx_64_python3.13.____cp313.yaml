@@ -26,7 +26,7 @@ libboost_devel:
 libcblas:
 - 3.9.* *netlib
 libptscotch:
-- 7.0.11
+- 7.0.18
 macos_machine:
 - x86_64-apple-darwin13.4.0
 mpi:
