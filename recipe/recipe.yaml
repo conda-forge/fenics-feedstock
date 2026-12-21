@@ -26,6 +26,7 @@ source:
       - petsc-3.25.patch
       - pybind11-3.1-overload-dispatch.patch
       - petsc-3.26.patch
+      - c++17.patch
 
 
 build:
